@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HighfieldAPI", "HighfieldAPI\HighfieldAPI.csproj", "{A1377E33-143C-45D9-A1EE-70FE7C08A0DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1377E33-143C-45D9-A1EE-70FE7C08A0DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1377E33-143C-45D9-A1EE-70FE7C08A0DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1377E33-143C-45D9-A1EE-70FE7C08A0DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1377E33-143C-45D9-A1EE-70FE7C08A0DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6E8FAAF0-9A72-4B45-999A-024BA0EF1C22}
+	EndGlobalSection
+EndGlobal

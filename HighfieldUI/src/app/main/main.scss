@@ -1,0 +1,21 @@
+.tables-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+.table-wrapper {
+  flex: 1;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #ccc;
+}

@@ -1,0 +1,6 @@
+@HighfieldAPI_HostAddress = http://localhost:5272
+
+GET {{HighfieldAPI_HostAddress}}/api/UserData
+Accept: application/json
+
+###
